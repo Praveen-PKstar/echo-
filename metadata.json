@@ -1,0 +1,6 @@
+{
+  "name": "CampusMemory",
+  "description": "A living, searchable memory for college students whose knowledge is scattered across PDFs, notes, screenshots and group chats.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
